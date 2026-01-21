@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Voyage & Travel</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Charis+SIL:ital,wght@0,400;0,700;1,400;1,700&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Macondo&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbary">
+      <div class="left">
+        <img src="./nav.png" alt="Logo" />
+        <ul class="links">
+          <li><a href="#des">Destinations</a></li>
+          <li><a href="#ser">Services</a></li>
+          <li><a href="#ab">About</a></li>
+          <li><a href="#test">Testimonials</a></li>
+          <li><a href="#con">Contact</a></li>
+          <li class="box"><a href="#book">Book Now</a></li>
+        </ul>
+      </div>
+    </nav>
+    <!-- SECTION1 PLANE BG -->
+<section class="section1">
+  
+  <video class="bg-video" autoplay muted loop playsinline>
+    <source src="./og.mp4" type="video/mp4" >
+  </video>
+
+
+  <div class="content">
+    <h1>Discover Your Next<br /><span>Extraordinary Journey</span></h1>
+    <p>
+      Curated luxury travel experiences designed for those who seek
+      adventure, comfort, and unforgettable moments.
+    </p>
+    <button id="ab" class="btn">Start Exploring →</button>
+
+ 
+    <div class="scroll-mouse">
+      <div class="mouse-body">
+        <div class="wheel"></div>
+      </div>
+      <span class="scroll-text">Scroll to explore</span>
+    </div>
+  </div>
+</section>
+<!--  SECTION2 / ABOUT / OUR STORY -->
+    <section class="section2">
+      <div class="text">
+        <h3>Our Story</h3>
+        <div class="line"></div>
+        <h1>
+          <span id="title">Crafting Journeys,</span><br />Creating Memories
+        </h1>
+        <p>
+          Since 2010, we've been curating exceptional travel experiences for
+          discerning travelers who seek more than just a destination—they seek
+          transformation.
+          <br /><br />
+          Our passion for exploration, combined with decades of expertise,
+          allows us to design personalized journeys that resonate with your
+          aspirations. From remote islands to historic cities, we open doors to
+          the world's most extraordinary <span id="des">places</span>.
+        </p>
+      </div>
+      <br />
+      <div class="line1"></div>
+
+      <div class="text1">
+        <h3>Featured Destinations</h3>
+        <div class="line"></div>
+        <h1>
+          <span id="title1">Explore the World's</span><br />Most Beautiful
+          Places
+        </h1>
+      </div>
+    </section>
+<!-- CARD SECTION / ROW 1 -->
+    <div class="container my-5">
+      <div class="row gx-3 gy-4">
+        <div class="col-4">
+          <div class="scard">
+            <div class="cardimg">
+              <span class="cardbox">Mediterranean</span>
+              <span class="cardprice">Santorini</span>
+              <div class="location">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Greece</span>
+              </div>
+              <img src="./1.jpg" alt="Essential Build" />
+            </div>
+            <div class="content">
+              <p>
+                White-washed villages cascading down cliffsides overlooking the
+                Aegean Sea.
+              </p>
+              <button class="cardbtn">
+                View Details → <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-4">
+          <div class="scard">
+            <div class="cardimg">
+              <span class="cardbox">Tropical</span>
+              <span class="cardprice">Bali</span>
+              <div class="location">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Indonesia</span>
+              </div>
+              <img src="./2.webp" alt="Essential Build" />
+            </div>
+            <div class="content">
+              <p>
+                Tropical paradise with pristine beaches, lush rice terraces, and
+                ancient temples.
+              </p>
+              <button class="cardbtn">
+                View Details<i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-4">
+          <div class="scard">
+            <div class="cardimg">
+              <span class="cardbox">Cultural</span>
+              <span class="cardprice">Paris</span>
+              <div class="location">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>France</span>
+              </div>
+              <img src="./3.jpg" alt="Essential Build" />
+            </div>
+            <div class="content">
+              <p>
+                The city of lights, romance, and timeless elegance. Art,
+                culture, and cuisine.
+              </p>
+              <button class="cardbtn">
+                View Details<i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+<!-- CARD SECTION / ROW 2 -->
+    <div class="container my-5">
+      <div class="row gx-3 gy-4">
+        <div class="col-4">
+          <div class="scard">
+            <div class="cardimg">
+              <span class="cardbox">Luxury</span>
+              <span class="cardprice">Maldives</span>
+              <div class="location">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Indian Ocean</span>
+              </div>
+              <img src="./4.webp" alt="Essential Build" />
+            </div>
+            <div class="content">
+              <p>
+                Overwater villas, crystal-clear lagoons, and world-class diving
+                experiences.
+              </p>
+              <button class="cardbtn">
+                View Details<i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-4">
+          <div class="scard">
+            <div class="cardimg">
+              <span class="cardbox">Adventure</span>
+              <span class="cardprice">Swiss Alps</span>
+              <div class="location">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Switzerland</span>
+              </div>
+              <img src="./5.jpg" alt="Essential Build" />
+            </div>
+            <div class="content">
+              <p>
+                Majestic mountains, pristine lakes, and charming alpine
+                villages.
+              </p>
+              <button class="cardbtn">
+                View Details<i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-4">
+          <div class="scard">
+            <div class="cardimg">
+              <span class="cardbox">Coastal</span>
+              <span class="cardprice">Amalfi Coast</span>
+              <div class="location">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Italy</span>
+              </div>
+              <img src="./6.jpg" alt="Essential Build" />
+            </div>
+            <div class="content">
+              <p>
+                Dramatic coastline with pastel-colored villages perched above
+                azure waters.
+              </p>
+              <button id="ser" class="cardbtn">
+                View Details<i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+<!--  SECTION3 / SERVICES -->
+    <div class="section3">
+      <div class="text2">
+        <h3>OUR SERVICES</h3>
+        <div class="line"></div>
+        <h1>
+          <span id="title2">How We Create</span><br />Unforgettable Journeys
+        </h1>
+      </div>
+
+      <div class="box row">
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="boxx">
+            <div class="boxcontent">
+              <div class="icon-circle">
+                <i class="fa-solid fa-compass"></i>
+              </div>
+              <h2>Custom Trips</h2>
+              <p>
+                Tailor-made itineraries designed around your unique preferences,
+                pace, and passions.
+              </p>
+              <ul>
+                <li>Personalized Planning</li>
+                <li>Flexible Schedules</li>
+                <li>Private Experiences</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="boxx">
+            <div class="boxcontent">
+              <div class="icon-circle">
+                <i class="fa-solid fa-ship"></i>
+              </div>
+              <h2>Luxury Voyages</h2>
+              <p>
+                Indulge in world-class accommodations, exclusive access, and
+                premium travel experiences designed for comfort and elegance.
+              </p>
+              <ul>
+                <li>5-Star Hotels</li>
+                <li>Private Transfers</li>
+                <li id="test">Concierge Service</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="boxx">
+            <div class="boxcontent">
+              <div class="icon-circle">
+                <i class="fa-solid fa-users"></i>
+              </div>
+              <h2>Guided Tours</h2>
+              <p>
+                Expert-led journeys enriched with local knowledge, seamless
+                logistics, and carefully curated cultural experiences.
+              </p>
+              <ul>
+                <li>Local Experts</li>
+                <li>Small Groups</li>
+                <li>Cultural Immersion</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+<!-- SECTION4 / TESTIMONIALS -->
+    <section class="section4">
+      <div class="container">
+        <div class="text3">
+          <h3>TESTIMONIALS</h3>
+          <div class="line"></div>
+          <h1>
+            <span id="title3">Stories from Our</span><br />
+            Satisfied Travelers
+          </h1>
+        </div>
+
+        <div class="row gx-4 gy-4 justify-content-center">
+          <div class="col-lg-4 col-md-6 col-sm-12">
+            <div class="boxx">
+              <div class="boxcontent">
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <h4>Greek Islands Experience</h4>
+                <p>
+                  “The attention to detail was extraordinary. Every moment was
+                  perfectly orchestrated, from the private yacht in Santorini to
+                  the candlelit dinner overlooking the caldera. This wasn't just
+                  a vacation—it was a dream come to life.”
+                </p>
+                <hr />
+                <h3>Sarah Mitchell</h3>
+                <span class="loc">New York, USA</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 col-sm-12">
+            <div class="boxx">
+              <div class="boxcontent">
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <h4>Luxury Alpine Escape</h4>
+                <p>
+                  “We've traveled extensively, but nothing compares to the
+                  personalized service and exclusive access we received. The
+                  guides were knowledgeable, the accommodations impeccable, and
+                  every detail exceeded our expectations.”
+                </p>
+                <hr />
+                <h3>James & Emma Thompson</h3>
+                <span class="loc">London, UK</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 col-sm-12">
+            <div class="boxx">
+              <div class="boxcontent">
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <h4>Bali Cultural Journey</h4>
+                <p id="move">
+                  “An absolutely transformative journey. The team understood
+                  exactly what we were looking for and delivered beyond
+                  imagination. From the pristine beaches to the cultural
+                  immersion, every day brought new wonders.”
+                </p>
+                <hr />
+                <h3>Michael Chen</h3>
+                <span class="loc">Singapore</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+<!-- SECTION5 / BOOK NOW -->
+    <section id="book" class="section5">
+      <div class="contents">
+        <div class="icon">
+          <i class="fa-solid fa-wand-magic-sparkles"></i>
+        </div>
+        <h1>Ready to Begin Your<br /><span>Next Adventure?</span></h1>
+        <p>
+          Let our expert travel curators design a personalized journey that
+          matches your dreams. Your extraordinary voyage awaits.
+        </p>
+        <button class="btns">Plan Your Voyage</button>
+        <h4>Speak with a travel specialist · No commitment required</h4>
+      </div>
+    </section>
+<!-- FOOTER -->
+    <footer class="foot">
+      <div id="con" class="container">
+        <div class="row">
+          <div class="col-4 lefty">
+            <h1>Voyage & Travel</h1>
+            <p>
+              Crafting extraordinary travel experiences for discerning explorers
+              since 2010. Where luxury meets adventure, and dreams become
+              reality.
+            </p>
+            <div class="social-icons">
+              <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+              <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+              <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+          </div>
+
+          <div class="col-4">
+            <h1>Quick Links</h1>
+            <ul class="quick">
+              <li><a href="#des">Destinations</a></li>
+              <li><a href="#serv">Services</a></li>
+              <li><a href="#ab">About Us</a></li>
+              <li><a href="#test">Testimonials</a></li>
+              <li><a href="">Blog</a></li>
+              <li><a href="">Careers</a></li>
+            </ul>
+          </div>
+
+          <div class="col-4">
+            <h1>Contact Us</h1>
+            <div class="contact-icons">
+              <div class="icon-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>123 Travel Avenue<br />New York, NY 10001</span>
+              </div>
+              <div class="icon-item">
+                <i class="fa-solid fa-phone"></i>
+                <span>+1 (212) 555-1234</span>
+              </div>
+              <div class="icon-item">
+                <i class="fa-solid fa-envelope"></i>
+                <span>hello@voyagetravel.com</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="line3"></div>
+
+        <div class="row">
+          <div class="col-8">
+            <h4 id="rights">
+              © 2026 Voyage & Travel Agency. All rights reserved.
+            </h4>
+          </div>
+          <div class="col-4">
+            <ul class="fu">
+              <li><a href="">Privacy Policy</a></li>
+              <li><a href="">Terms of Service</a></li>
+              <li><a href="">Cookie Policy</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
