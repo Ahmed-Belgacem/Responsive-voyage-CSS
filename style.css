@@ -2,7 +2,7 @@
 .navbary {
     width: 100%;
     height: 78px;
-    padding: 0 44px;
+    padding: 0 15px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -791,15 +791,15 @@ bottom: 37px;
 
         @media (max-width: 567px) {
     #email{
-        font-size: 13px;
+        font-size: 10px;
 }
     }
 
 
-       @media (max-width: 411) {
+       @media (max-width: 411px) {
     #email{
-          font-size: 5px;
-  margin-left: -2px;
+          font-size: 8px;
+  
 }
     }
 
