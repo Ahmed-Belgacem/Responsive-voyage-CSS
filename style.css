@@ -796,6 +796,14 @@ bottom: 37px;
     }
 
 
+       @media (max-width: 411) {
+    #email{
+          font-size: 8px;
+  margin-left: -2px;
+}
+    }
+
+
 
 
     
